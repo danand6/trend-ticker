@@ -1,0 +1,61 @@
+Fashion Trend Ticker (Demo) – What each file does and how it fits together
+=======================================================================
+
+Data layout
+- data/raw/latest/*.json and data/raw/previous/*.json: Snapshots from the Google Trends + news RSS fetchers. Each line: {"term","source","volume"}. Latest vs previous lets us compute momentum.
+- data/processed/trends.json: Processed, aggregated trends written by the Spark job (secondary artifact; Postgres is primary).
+
+Ingestion – ingestion/google_trends_fetch.py & ingestion/news_mentions_fetch.py
+- Google Trends fetcher: uses pytrends to pull interest_per_term, rotates the previous snapshot file, and writes data/raw/latest/google_trends.json.
+- News mentions fetcher: uses feedparser to scan curated fashion RSS feeds, counts mentions per term, rotates snapshots, and writes data/raw/latest/news_mentions.json.
+
+Batch processing (Spark) – process/trend_batch_job.py
+- Imports and config: sets paths for raw input, processed output, and POSTGRES_URL env (Postgres required).
+- get_spark(): Builds a SparkSession (UTC tz; binds to localhost to avoid Py4J bind issues).
+- _read_snapshot(): Reads JSON from a directory; errors if none found.
+- _calculate_metrics():
+  - Reads current and previous snapshots into DataFrames.
+  - Aggregates current by term+source to keep per-source breakdown.
+  - Aggregates previous volumes per term.
+  - Joins current+previous, fills missing previous with 0.
+  - Computes momentum_pct and state (TRENDING/DECLINING/STABLE), stamps updated_at, sorts by momentum.
+- _export_json(): Writes processed records to data/processed/trends.json.
+- _persist_postgres(): Creates/upserts trends table in Postgres (JSONB for source_breakdown, TIMESTAMPTZ for updated_at).
+- run(): Orchestrates Spark -> metrics -> collect -> normalize types -> write JSON -> write Postgres -> stop Spark.
+
+Serving layer (API) – app/main.py
+- Config: Requires Postgres (POSTGRES_URL/DATABASE_URL). JSON fallback is only for emergencies if DB is unreachable.
+- Pydantic models: Trend, TrendDetail (+history), SourceMeta, HistoryPoint.
+- TrendStore: Data access with fallbacks: Postgres -> JSON (JSON only as emergency fallback).
+  - _rows_from_postgres(): Reads all rows from Postgres, expands JSONB, stringifies updated_at.
+  - _rows_from_json(): Loads processed/trends.json if no DB.
+  - load_records(): Prefers Postgres, otherwise uses JSON or 503s if none.
+- App setup: FastAPI app, mounts /dashboard if present.
+- Cache: In-memory TTL (30s) for /api/v1/trends/top (standing in for Redis cache in the diagram).
+- Routes:
+  - / : redirects to /dashboard if present, else returns health JSON.
+  - /api/v1/trends/top : limit/state/sort params; uses cache; filters/sorts records.
+  - /api/v1/terms/{term} : detail for one term + synthetic history (previous/current volumes).
+  - /api/v1/meta/sources : aggregates total_volume and term_count per source.
+
+Dashboard (static) – dashboard/
+- index.html: Layout for “Top Trends” + “Sources” panels; loads JS/CSS.
+- styles.css: Dark theme, cards, badges for states, responsive grid.
+- app.js:
+  - Fetches /api/v1/trends/top with filters; renders cards (term, state badge, volume, momentum, updated_at).
+  - Fetches /api/v1/meta/sources; renders source stats.
+  - On card click, fetches /api/v1/terms/{term} and shows quick alert with detail.
+
+Docs/deps
+- README.md: Quickstart (fetch -> Spark -> API -> dashboard), architecture walkthrough, env notes (POSTGRES_URL, ingestion options), endpoints, dashboard link.
+- requirements.txt: pyspark, fastapi, uvicorn, psycopg2-binary, PyPDF2, pytrends, feedparser.
+
+How to run the demo
+1) Ensure Postgres is up and POSTGRES_URL is exported (e.g., postgresql://postgres@localhost:5432/trends).
+2) Refresh raw data (optional but recommended): run the Google Trends + news fetchers under ingestion/.
+3) Generate processed data with Spark: python process/trend_batch_job.py
+4) Start API: uvicorn app.main:app --reload --port 8000
+5) Open: http://127.0.0.1:8000/dashboard (or hit /api/v1/trends/top, /api/v1/terms/{term}, /api/v1/meta/sources).
+
+Removed / cleanup
+- process/bootstrap_demo_data.py (no-Spark fallback) removed; Spark is the only generation path now.

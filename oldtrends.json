@@ -1,0 +1,776 @@
+[
+  {
+    "term": "wardrobe management",
+    "current_volume": 16.0,
+    "source_breakdown": {
+      "google_trends": 2.0,
+      "news_mentions": 14.0
+    },
+    "previous_volume": 10.0,
+    "momentum_pct": 60.0,
+    "state": "TRENDING",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "style quiz",
+    "current_volume": 65.0,
+    "source_breakdown": {
+      "google_trends": 65.0
+    },
+    "previous_volume": 58.0,
+    "momentum_pct": 12.068965517241379,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "inclusive fashion",
+    "current_volume": 5.0,
+    "source_breakdown": {
+      "google_trends": 5.0
+    },
+    "previous_volume": 5.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "size inclusive",
+    "current_volume": 7.0,
+    "source_breakdown": {
+      "google_trends": 7.0
+    },
+    "previous_volume": 7.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "personal style",
+    "current_volume": 42.0,
+    "source_breakdown": {
+      "google_trends": 42.0
+    },
+    "previous_volume": 42.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "event fashion",
+    "current_volume": 5.0,
+    "source_breakdown": {
+      "google_trends": 5.0
+    },
+    "previous_volume": 5.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "occasion style",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "travel style",
+    "current_volume": 3.0,
+    "source_breakdown": {
+      "google_trends": 3.0
+    },
+    "previous_volume": 3.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion needs",
+    "current_volume": 11.0,
+    "source_breakdown": {
+      "google_trends": 11.0
+    },
+    "previous_volume": 11.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "thrift finds",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "cultural awareness",
+    "current_volume": 12.0,
+    "source_breakdown": {
+      "google_trends": 12.0
+    },
+    "previous_volume": 12.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "shop small",
+    "current_volume": 40.0,
+    "source_breakdown": {
+      "google_trends": 40.0
+    },
+    "previous_volume": 40.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "designer review",
+    "current_volume": 5.0,
+    "source_breakdown": {
+      "google_trends": 5.0
+    },
+    "previous_volume": 5.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "body confidence",
+    "current_volume": 7.0,
+    "source_breakdown": {
+      "google_trends": 7.0
+    },
+    "previous_volume": 7.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "clothing guide",
+    "current_volume": 23.0,
+    "source_breakdown": {
+      "google_trends": 23.0
+    },
+    "previous_volume": 23.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "party outfit",
+    "current_volume": 62.0,
+    "source_breakdown": {
+      "google_trends": 62.0
+    },
+    "previous_volume": 62.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion goals",
+    "current_volume": 6.0,
+    "source_breakdown": {
+      "google_trends": 6.0
+    },
+    "previous_volume": 6.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "casual chic",
+    "current_volume": 7.0,
+    "source_breakdown": {
+      "google_trends": 7.0
+    },
+    "previous_volume": 7.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "style 101",
+    "current_volume": 4.0,
+    "source_breakdown": {
+      "google_trends": 4.0
+    },
+    "previous_volume": 4.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "body positivity",
+    "current_volume": 11.0,
+    "source_breakdown": {
+      "google_trends": 11.0
+    },
+    "previous_volume": 11.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "smart wardrobe",
+    "current_volume": 3.0,
+    "source_breakdown": {
+      "google_trends": 3.0
+    },
+    "previous_volume": 3.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "color theory",
+    "current_volume": 44.0,
+    "source_breakdown": {
+      "google_trends": 44.0
+    },
+    "previous_volume": 44.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "style inspiration",
+    "current_volume": 19.0,
+    "source_breakdown": {
+      "google_trends": 19.0
+    },
+    "previous_volume": 19.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "curve fashion",
+    "current_volume": 18.0,
+    "source_breakdown": {
+      "google_trends": 18.0
+    },
+    "previous_volume": 18.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "workwear",
+    "current_volume": 72.0,
+    "source_breakdown": {
+      "google_trends": 72.0
+    },
+    "previous_volume": 72.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "closet organization",
+    "current_volume": 14.0,
+    "source_breakdown": {
+      "google_trends": 14.0
+    },
+    "previous_volume": 14.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion rules",
+    "current_volume": 6.0,
+    "source_breakdown": {
+      "google_trends": 6.0
+    },
+    "previous_volume": 6.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "how to style",
+    "current_volume": 72.0,
+    "source_breakdown": {
+      "google_trends": 72.0
+    },
+    "previous_volume": 72.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "conscious fashion",
+    "current_volume": 4.0,
+    "source_breakdown": {
+      "google_trends": 4.0
+    },
+    "previous_volume": 4.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "minimal wardrobe",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "sustainable fashion",
+    "current_volume": 51.0,
+    "source_breakdown": {
+      "google_trends": 51.0
+    },
+    "previous_volume": 51.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "proportion and fit",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "traditional attire",
+    "current_volume": 2.0,
+    "source_breakdown": {
+      "google_trends": 2.0
+    },
+    "previous_volume": 2.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "wardrobe refresh",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "dress code",
+    "current_volume": 61.0,
+    "source_breakdown": {
+      "google_trends": 61.0
+    },
+    "previous_volume": 61.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "cultural influence",
+    "current_volume": 36.0,
+    "source_breakdown": {
+      "google_trends": 36.0
+    },
+    "previous_volume": 36.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "plus size fashion",
+    "current_volume": 52.0,
+    "source_breakdown": {
+      "google_trends": 52.0
+    },
+    "previous_volume": 52.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion education",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion basics",
+    "current_volume": 3.0,
+    "source_breakdown": {
+      "google_trends": 3.0
+    },
+    "previous_volume": 3.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "global fashion",
+    "current_volume": 26.0,
+    "source_breakdown": {
+      "google_trends": 26.0
+    },
+    "previous_volume": 26.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "closet assessment",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "outfit inspiration",
+    "current_volume": 8.0,
+    "source_breakdown": {
+      "google_trends": 8.0
+    },
+    "previous_volume": 8.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "ethical fashion",
+    "current_volume": 16.0,
+    "source_breakdown": {
+      "google_trends": 16.0
+    },
+    "previous_volume": 16.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "love your body",
+    "current_volume": 22.0,
+    "source_breakdown": {
+      "google_trends": 22.0
+    },
+    "previous_volume": 22.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "inclusive style",
+    "current_volume": 3.0,
+    "source_breakdown": {
+      "google_trends": 3.0
+    },
+    "previous_volume": 3.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "wedding guest outfit",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "capsule wardrobe",
+    "current_volume": 50.0,
+    "source_breakdown": {
+      "google_trends": 50.0
+    },
+    "previous_volume": 50.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "style for life",
+    "current_volume": 36.0,
+    "source_breakdown": {
+      "google_trends": 36.0
+    },
+    "previous_volume": 36.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "garment quality",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "circular fashion",
+    "current_volume": 14.0,
+    "source_breakdown": {
+      "google_trends": 14.0
+    },
+    "previous_volume": 14.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "styling tips",
+    "current_volume": 9.0,
+    "source_breakdown": {
+      "google_trends": 9.0
+    },
+    "previous_volume": 9.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "slow fashion",
+    "current_volume": 29.0,
+    "source_breakdown": {
+      "google_trends": 29.0
+    },
+    "previous_volume": 29.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "eco fashion",
+    "current_volume": 5.0,
+    "source_breakdown": {
+      "google_trends": 5.0
+    },
+    "previous_volume": 5.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "vintage fashion",
+    "current_volume": 11.0,
+    "source_breakdown": {
+      "google_trends": 11.0
+    },
+    "previous_volume": 11.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "upcycled clothing",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "heritage fashion",
+    "current_volume": 6.0,
+    "source_breakdown": {
+      "google_trends": 6.0
+    },
+    "previous_volume": 6.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "green wardrobe",
+    "current_volume": 12.0,
+    "source_breakdown": {
+      "google_trends": 12.0
+    },
+    "previous_volume": 12.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "closet edit",
+    "current_volume": 3.0,
+    "source_breakdown": {
+      "google_trends": 3.0
+    },
+    "previous_volume": 3.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion tips",
+    "current_volume": 22.0,
+    "source_breakdown": {
+      "google_trends": 22.0
+    },
+    "previous_volume": 22.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "ethnic wear",
+    "current_volume": 38.0,
+    "source_breakdown": {
+      "google_trends": 38.0
+    },
+    "previous_volume": 38.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "niche brands",
+    "current_volume": 2.0,
+    "source_breakdown": {
+      "google_trends": 2.0
+    },
+    "previous_volume": 2.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "cultural fashion",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "fashion finds",
+    "current_volume": 1.0,
+    "source_breakdown": {
+      "google_trends": 1.0
+    },
+    "previous_volume": 1.0,
+    "momentum_pct": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "closet favorites",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "beginner style",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "personal style formula",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "wardrobe declutter",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "rare fashion pieces",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "style principles",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "self-love style",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  },
+  {
+    "term": "outfit building",
+    "current_volume": 0.0,
+    "source_breakdown": {
+      "google_trends": 0.0
+    },
+    "previous_volume": 0.0,
+    "state": "STABLE",
+    "updated_at": "2025-12-09T19:00:33+00:00"
+  }
+]

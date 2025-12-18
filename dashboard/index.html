@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Trend Ticker Dashboard (Demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Fashion Trend Ticker</h1>
+    <p class="subtitle">Demo dashboard rendering the API outputs.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <div class="panel-header">
+        <h2>All Trends</h2>
+        <span id="trend-count" class="count-pill"></span>
+        <div class="controls">
+          <select id="state-filter">
+            <option value="">All</option>
+            <option value="TRENDING">Trending</option>
+            <option value="STABLE">Stable</option>
+            <option value="DECLINING">Declining</option>
+          </select>
+          <select id="sort-order">
+            <option value="momentum" selected>Sort: Momentum</option>
+            <option value="volume">Sort: Volume</option>
+          </select>
+        </div>
+      </div>
+      <div id="trends" class="card-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Sources</h2>
+      </div>
+      <ul id="sources" class="source-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>API driven demo · /api/v1/trends/top · /api/v1/terms/&lt;term&gt; · /api/v1/meta/sources</span>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

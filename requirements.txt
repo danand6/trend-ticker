@@ -1,0 +1,7 @@
+pyspark
+fastapi
+uvicorn
+PyPDF2
+psycopg2-binary
+pytrends
+feedparser
